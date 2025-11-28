@@ -1,0 +1,8 @@
+{
+  "name": "Sketch-to-Math 3D Modeler",
+  "description": "Converts 2D sketches into parametric 3D surface models. Features preset interpretations of your sketches and allows AI-driven generation of new math models from images.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
